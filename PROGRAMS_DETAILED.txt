@@ -1,0 +1,29 @@
+# Comprehensive Program Information for IST
+
+## Program Overview
+The IST (Information Science and Technology) program is designed to equip students with the knowledge and skills needed to excel in the rapidly-evolving fields of information technology and computer science.
+
+## Core Courses
+- **Introduction to Programming**: Covers basic programming concepts and problem-solving strategies.
+- **Data Structures**: Focuses on the organization, management, and storage of data.
+- **Database Management**: Teaches the fundamentals of database design and SQL.
+- **Web Development**: Introduction to web technologies and building responsive websites.
+
+## Electives
+- **Mobile App Development**: Learn how to create applications for mobile devices.
+- **Artificial Intelligence**: Provides insight into the principles of AI and machine learning.
+- **Cybersecurity**: Covers the essential aspects of securing computer systems and networks.
+
+## Practical Experience
+Students will have opportunities for hands-on projects, internships, and collaborations with local tech companies.
+
+## Career Opportunities
+Graduates can pursue careers in:
+- Software Development
+- Data Analysis
+- Web Development
+- IT Project Management
+
+## Additional Resources
+- **Mentorship Programs**: Connect with industry professionals.
+- **Workshops/Seminars**: Regular events featuring guest speakers from the tech industry.
